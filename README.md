@@ -1,0 +1,1 @@
+# write-a-program-to-check-whether-a-given-number-is-a-multiple-of-10.
